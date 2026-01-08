@@ -18,8 +18,21 @@ Inserta aquí la captura del código o de la ejecución.
 - Archivo: ![alt text](assets/image.png)
 
 
-### Captura 2 
+### Captura 2
 Inserta aquí una segunda captura si aplica.
-- Archivo: `assets/captura-2.png`
+Ejecucion del codigo size en O(1)
+- Archivo:![alt text](image.png)
+![alt text](image-1.png)
+Este codigo de Size es 0(1) ya que el codigo no cuenta con ningun bucle o for en sus funcion.
+
+
+
+## Evidencias GRAPH
+Evidencia 1 – Código fuente
+### Captura 1
+![alt text](image-2.png)
+
+### Captura 2
+
 
 
